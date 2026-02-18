@@ -24,8 +24,8 @@ OWNER = os.environ.get("OWNER", "ALONEKINGSTAR77")
 ADMINS = [OWNER_ID]
 
 # Force Subscribe Configuration
-INITIAL_FSUB = [-1003884048084, -1003376668245, -1003569023885]
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1003444768506")) # Your db channel Id
+INITIAL_FSUB = [-1003829663116,-1003751074840-1003884048084,-1003376668245]
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1003782550795")) # Your db channel Id
 
 # UI / Design Configuration
 BOT_NAME = "⚡𝗛𝗘𝗠𝗔𝗡𝗧𝗛⚡"
